@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forbatt SA - Innovative Energy Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #2e7d32;
+            --secondary-green: #4caf50;
+            --accent-red: #d32f2f;
+            --light-red: #ff6659;
+            --white: #ffffff;
+            --light-gray: #f5f5f5;
+            --medium-gray: #e0e0e0;
+            --dark-gray: #333333;
+            --text-dark: #212121;
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--white);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--dark-gray);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background: var(--white);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo {
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-green);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            text-decoration: none;
+        }
+        
+        .logo-img {
+            height: 100%;
+            margin-right: 10px;
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+        
+        .logo-subtitle {
+            font-size: 12px;
+            color: var(--accent-red);
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 30px;
+            position: relative;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark-gray);
+            font-weight: 500;
+            transition: var(--transition);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 16px;
+            position: relative;
+        }
+        
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--accent-red);
+            transition: var(--transition);
+        }
+        
+        nav ul li a:hover {
+            color: var(--primary-green);
+        }
+        
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+        
+        .nav-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: var(--primary-green);
+            cursor: pointer;
+        }
+        
+        .btn {
+            background: var(--accent-red);
+            color: var(--white);
+            padding: 12px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 14px;
+            box-shadow: 0 4px 10px rgba(211, 47, 47, 0.25);
+        }
+        
+        .btn:hover {
+            background: var(--light-red);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(211, 47, 47, 0.35);
+        }
+        
+        .btn-green {
+            background: var(--primary-green);
+            box-shadow: 0 4px 10px rgba(46, 125, 50, 0.25);
+        }
+        
+        .btn-green:hover {
+            background: var(--secondary-green);
+            box-shadow: 0 6px 15px rgba(46, 125, 50, 0.35);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary-green);
+            color: var(--primary-green);
+            box-shadow: none;
+        }
+        
+        .btn-outline:hover {
+            background: var(--primary-green);
+            color: var(--white);
+        }
+        
+        /* Hero Section with Video */
+        .hero {
+            padding: 120px 0 100px;
+            background: linear-gradient(135deg, rgba(245, 245, 245, 0.95) 0%, rgba(224, 224, 224, 0.9) 100%), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill="%23f5f5f5" width="100" height="100"/><path d="M0,0 L100,100" stroke="%23e0e0e0" stroke-width="1"/></svg>');
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-with-video {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+        
+        .hero-text {
+            flex: 1;
+        }
+        
+        .hero-text h1 {
+            font-size: 2.8rem;
+            color: var(--primary-green);
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .hero-text p {
+            font-size: 1.2rem;
+            color: var(--dark-gray);
+            margin-bottom: 30px;
+        }
+        
+        .hero-video {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        /* Services Section with Warranty Video */
+        .services {
+            padding: 100px 0;
+            background: var(--white);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary-green);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 4px;
+            background: var(--accent-red);
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        
+        .section-title p {
+            color: var(--dark-gray);
+            max-width: 700px;
+            margin: 30px auto 0;
+            font-size: 1.2rem;
+        }
+        
+        .warranty-section {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin: 60px 0;
+            padding: 40px;
+            background: var(--light-gray);
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        
+        .warranty-info {
+            flex: 1;
+        }
+        
+        .warranty-info h3 {
+            font-size: 1.8rem;
+            color: var(--primary-green);
+            margin-bottom: 20px;
+        }
+        
+        .warranty-info p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--dark-gray);
+        }
+        
+        .warranty-video {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        /* Features Section */
+        .features {
+            padding: 100px 0;
+            background: var(--light-gray);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .feature-card {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+            border-top: 4px solid var(--primary-green);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature-card i {
+            font-size: 2.5rem;
+            color: var(--accent-red);
+            margin-bottom: 20px;
+        }
+        
+        .feature-card h3 {
+            margin-bottom: 15px;
+            color: var(--primary-green);
+        }
+        
+        /* Locations Section */
+        .locations {
+            padding: 100px 0;
+            background: var(--white);
+            position: relative;
+        }
+        
+        .locations:before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100px;
+            top: -50px;
+            left: 0;
+            background: var(--white);
+            transform: skewY(-2deg);
+            z-index: -1;
+        }
+        
+        .locations-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .location-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .location-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .map-container {
+            height: 250px;
+            width: 100%;
+            background: var(--medium-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--dark-gray);
+            font-weight: 500;
+        }
+        
+        .location-info {
+            padding: 30px;
+        }
+        
+        .location-info h3 {
+            color: var(--primary-green);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .location-info h3 i {
+            margin-right: 10px;
+            color: var(--accent-red);
+        }
+        
+        .location-info p {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            color: var(--dark-gray);
+        }
+        
+        .location-info i {
+            margin-right: 12px;
+            color: var(--accent-red);
+            width: 20px;
+            text-align: center;
+        }
+        
+        /* Technical Assistance Section */
+        .technical-assistance {
+            padding: 100px 0;
+            background: var(--light-gray);
+            position: relative;
+        }
+        
+        .technical-assistance:before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100px;
+            top: -50px;
+            left: 0;
+            background: var(--light-gray);
+            transform: skewY(-2deg);
+            z-index: -1;
+        }
+        
+        .assistance-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 60px;
+            align-items: center;
+            margin-top: 50px;
+        }
+        
+        .assistance-content {
+            padding-right: 20px;
+        }
+        
+        .assistance-content h2 {
+            color: var(--primary-green);
+            margin-bottom: 25px;
+            font-size: 2.2rem;
+        }
+        
+        .assistance-content p {
+            margin-bottom: 20px;
+            color: var(--dark-gray);
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+        
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: var(--primary-green);
+            color: var(--white);
+            border-radius: 50%;
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 20px;
+        }
+        
+        .social-icons a:hover {
+            background: var(--accent-red);
+            transform: translateY(-3px);
+        }
+        
+        .contact-info {
+            margin-top: 40px;
+            background: var(--white);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid var(--accent-red);
+        }
+        
+        .contact-info p {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-info i {
+            margin-right: 12px;
+            color: var(--accent-red);
+            width: 20px;
+            text-align: center;
+        }
+        
+        .contact-form {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+        
+        .contact-form h3 {
+            color: var(--primary-green);
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 1.8rem;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 500;
+            color: var(--dark-gray);
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 15px 20px;
+            border: 1px solid var(--medium-gray);
+            border-radius: 8px;
+            font-size: 16px;
+            transition: var(--transition);
+            font-family: 'Roboto', sans-serif;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.2);
+        }
+        
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--primary-green);
+            color: var(--white);
+            padding: 80px 0 30px;
+            position: relative;
+        }
+        
+        footer:before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100px;
+            top: -50px;
+            left: 0;
+            background: var(--primary-green);
+            transform: skewY(-2deg);
+            z-index: -1;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+        
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: var(--white);
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .footer-section p {
+            margin-bottom: 20px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.8;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 25px;
+            font-size: 1.3rem;
+            color: var(--white);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .footer-section h3:after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 3px;
+            background: var(--accent-red);
+            bottom: -10px;
+            left: 0;
+            border-radius: 2px;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section ul li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-section ul li a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition);
+            display: inline-block;
+        }
+        
+        .footer-section ul li a:hover {
+            color: var(--white);
+            transform: translateX(5px);
+        }
+        
+        .footer-section .contact-info {
+            background: transparent;
+            padding: 0;
+            border-left: none;
+        }
+        
+        .footer-section .contact-info p {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .footer-section .contact-info i {
+            color: var(--accent-red);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+            
+            .locations-container,
+            .assistance-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .assistance-content {
+                padding-right: 0;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav {
+                width: 100%;
+                margin-top: 20px;
+                display: none;
+            }
+            
+            nav.active {
+                display: block;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                width: 100%;
+            }
+            
+            nav ul li {
+                margin: 10px 0;
+                width: 100%;
+                text-align: center;
+            }
+            
+            .nav-btn {
+                display: block;
+                position: absolute;
+                top: 20px;
+                right: 20px;
+            }
+            
+            .hero-with-video,
+            .warranty-section {
+                flex-direction: column;
+            }
+            
+            .hero-video,
+            .warranty-video {
+                width: 100%;
+                margin-top: 30px;
+            }
+            
+            .hero-text h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-text p {
+                font-size: 1.1rem;
+            }
+            
+            .warranty-section {
+                padding: 25px;
+            }
+            
+            .contact-form {
+                padding: 25px;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .footer-section h3:after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+        
+        /* Animation */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease forwards;
+        }
+        
+        .delay-1 {
+            animation-delay: 0.2s;
+        }
+        
+        .delay-2 {
+            animation-delay: 0.4s;
+        }
+        
+        .delay-3 {
+            animation-delay: 0.6s;
+        }
+        .hero {
+    position: relative;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4); /* dark overlay */
+}
+.hero .container {
+    position: relative;
+    z-index: 1;
+}
+.hero h1,
+.hero h2,
+.hero p {
+    color: white;
+}
+
+        </style>
+</head>
+<body>
+    <!-- Header with Logo -->
+<header>
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center; padding: 15px 0;">
+        <!-- Logo on the top left -->
+        <a href="#">
+            <img src="images.jpg" alt="Forbatt Logo" style="height: 160px;"> <!-- Increased size -->
+        </a>
+
+        <!-- Navigation and Talk to Us button on the right -->
+        <div style="display: flex; align-items: center; gap: 30px;">
+            <nav id="mainNav">
+                <ul style="display: flex; list-style: none; gap: 30px; margin: 0; padding: 0;">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Solutions</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="#technical-assistance" class="btn">Talk to Us</a>
+        </div>
+    </div>
+</header>
+
+    <!-- Hero Section with Welcome Video -->
+    <section class="hero" style="background-image: url('welcome to forbatt.webp'); background-size: cover; background-position: center; width: 100%; color: white; text-align: center; padding: 120px 20px;">
+    <div class="container">
+        <div class="hero-text fade-in">
+            <h1>Welcome to Forbatt SA</h1>
+            <h2>How can we help you?</h2>
+            <a href="#solutions" class="btn btn-green">Explore Our Solutions</a>
+        </div>
+    </div>
+</section>
+
+<!-- About Forbatt Section -->
+<section class="about-forbatt" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px; padding: 80px 20px; max-width: 1200px; margin: 0 auto;">
+    <!-- Text -->
+    <div style="flex: 1; min-width: 300px;">
+        <h2 style="color: #2e7d32; font-size: 2.5rem;">Welcome to Forbatt SA</h2>
+        <p>Forbatt SA is an agent for energy products, video surveillance technology, security peripherals and intrusion products. Our focus are solutions that give the end-user the best of all worlds.</p>
+    </div>
+
+    <!-- Video -->
+    <div style="flex: 1; min-width: 300px;">
+        <iframe width="100%" height="388" src="https://www.youtube.com/embed/52wAcNrkfQo" title="Welcome To Forbatt SA Where Our Commitment Starts With You!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+</section>
+
+
+    <!-- Services Section with Warranty Video -->
+    <section id="solutions" class="services">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Our Services</h2>
+                <p>Comprehensive energy solutions with industry-leading support</p>
+            </div>
+            
+            <div class="warranty-section">
+                <div class="warranty-info fade-in delay-1">
+                    <h3>Industry Leading Warranties</h3>
+                    <p>We offer highly sought after warranties on our range of batteries. 3 years on our range of Gel batteries and 1 year on our Sealed-Lead Acid range. Our premium batteries are 100% maintenance-free.</p>
+                    <p>With Forbatt SA, you get peace of mind knowing your energy investment is protected by the most comprehensive warranties in the industry.</p>
+                </div>
+                
+                <div class="warranty-video fade-in delay-2">
+                    <!-- Warranty Video Embed -->
+                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/ig5e7p9q29g" title="Forbatt South Africa&#39;s Unmatched Warranty" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Why Choose Forbatt SA</h2>
+                <p>We provide innovative energy storage solutions with a focus on sustainability and reliability</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card fade-in delay-1">
+                    <i class="fas fa-battery-full"></i>
+                    <h3>Advanced Battery Technology</h3>
+                    <p>Our cutting-edge battery systems provide efficient and reliable energy storage for various applications.</p>
+                </div>
+                
+                <div class="feature-card fade-in delay-2">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Sustainable Solutions</h3>
+                    <p>We're committed to reducing carbon footprint through innovative and eco-friendly energy storage.</p>
+                </div>
+                
+                <div class="feature-card fade-in delay-3">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Reliable Performance</h3>
+                    <p>Our products are designed to deliver consistent performance even in the most demanding conditions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products" style="padding: 80px 20px; background-color: #f5f5f5; text-align: center;">
+    <h2 style="color: #2e7d32; font-size: 2.5rem; margin-bottom: 40px;">Our Products</h2>
+
+    <div class="products-grid" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px;">
+        <div class="product-card" style="flex: 1 1 250px; max-width: 300px;">
+            <img src="KEDACOM-300x300.jpg" alt="Product 1" style="width: 100%; height: auto; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+        </div>
+        <div class="product-card" style="flex: 1 1 250px; max-width: 300px;">
+            <img src="TVT2.jpg" alt="Product 2" style="width: 100%; height: auto; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+        </div>
+        <div class="product-card" style="flex: 1 1 250px; max-width: 300px;">
+            <img src="Outdo-Logo.webp" alt="Product 3" style="width: 100%; height: auto; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+        </div>
+    </div>
+</section>
+
+    <!-- Locations Section -->
+    <section class="locations">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Our Locations</h2>
+                <p>Visit us at any of our conveniently located offices across South Africa</p>
+            </div>
+            
+            <div class="locations-container">
+                <div class="location-card fade-in delay-1">
+                    <div class="map-container">
+                        <i class="fas fa-map-marker-alt" style="font-size: 48px;"></i>
+                        <span style="margin-left: 15px;">Johannesburg Map</span>
+                    </div>
+                    <div class="location-info">
+                        <h3><i class="fas fa-building"></i> Johannesburg Office</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 40 Falcon Lane, Lanseria Corporate Estate, Lanseria, Johannesburg, South Africa</p>
+                        <p><i class="fas fa-phone"></i> +27 11 469 3598</p>
+                        <p><i class="fas fa-envelope"></i> sales@forbatt.co</p>
+                    </div>
+                </div>
+                
+                <div class="location-card fade-in delay-2">
+                    <div class="map-container">
+                        <i class="fas fa-map-marker-alt" style="font-size: 48px;"></i>
+                        <span style="margin-left: 15px;">Cape Town Map</span>
+                    </div>
+                    <div class="location-info">
+                        <h3><i class="fas fa-building"></i> Cape Town Office</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 16 Bellray Business park, 5 Ampere Street, Stikland, Cape Town, South Africa</p>
+                        <p><i class="fas fa-phone"></i> +27 21 905 0095</p>
+                        <p><i class="fas fa-envelope"></i> sales@forbatt.co</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Assistance Section -->
+    <section id="technical-assistance" class="technical-assistance">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Technical Assistance</h2>
+                <p>Need help sourcing our products or with your projects? Contact us today</p>
+            </div>
+            
+            <div class="assistance-container">
+                <div class="assistance-content fade-in delay-1">
+                    <h2>Talk to Us</h2>
+                    <p>Do you need help sourcing our products or help with your projects? Use the contact details below to get in touch and we will direct you to the appropriate product specialist or department.</p>
+                    <p>Our team of experts is ready to assist you with technical specifications, product selection, and project planning to ensure you get the right energy solution for your needs.</p>
+                    
+                    <div class="social-icons">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> <strong>Johannesburg:</strong> +27 11 469 3598</p>
+                        <p><i class="fas fa-phone"></i> <strong>Cape Town:</strong> +27 21 905 0095</p>
+                        <p><i class="fas fa-envelope"></i> <strong>Email:</strong> sales@forbatt.co</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form fade-in delay-2">
+                    <h3>Send us a message</h3>
+                    <form id="technical-assistance-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="product-info">Product Information</option>
+                                <option value="technical-support">Technical Support</option>
+                                <option value="project-assistance">Project Assistance</option>
+                                <option value="quote">Request a Quote</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-green" style="width: 100%;">Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        FORBATT SA
+                    </div>
+                    <p>Innovating energy storage for a sustainable tomorrow. Forbatt SA provides cutting-edge battery technology and energy storage solutions across South Africa.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#solutions">Solutions</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#technical-assistance">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 40 Falcon Lane, Lanseria Corporate Estate, Lanseria, Johannesburg</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 16 Bellray Business park, Stikland, Cape Town</p>
+                        <p><i class="fas fa-phone"></i> JHB: +27 11 469 3598</p>
+                        <p><i class="fas fa-phone"></i> CPT: +27 21 905 0095</p>
+                        <p><i class="fas fa-envelope"></i> sales@forbatt.co</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Forbatt SA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation toggle
+        document.getElementById('navToggle').addEventListener('click', function() {
+            document.getElementById('mainNav').classList.toggle('active');
+        });
+        
+        // Form submission handling
+        document.getElementById('technical-assistance-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message. We will contact you shortly.');
+            this.reset();
+        });
+        
+        // Scroll animations
+        function checkFade() {
+            var elements = document.querySelectorAll('.fade-in');
+            elements.forEach(function(element) {
+                var position = element.getBoundingClientRect();
+                if(position.top < window.innerHeight - 100) {
+                    element.style.opacity = 1;
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        }
+        
+        window.addEventListener('scroll', checkFade);
+        window.addEventListener('load', checkFade);
+    </script>
+</body>
+</html>
